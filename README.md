@@ -108,6 +108,7 @@ npx skills add LiuZheng60/douyin-transcribe-lz
 ```
 
 
+
 ### 方式二：手动安装
 
 ```bash
