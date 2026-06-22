@@ -43,7 +43,7 @@
 
 ## 适用平台
 
-本 Skill 已在国内主流 Agent 平台测试可用，支持中文环境与国内网络：
+本 Skill 已在国内主流 Agent 平台测试可用，优化支持中文环境与国内网络：
 
 - [WorkBuddy](https://www.codebuddy.cn/)
 - [Qclaw](https://qclaw.ai/)
@@ -96,8 +96,17 @@ python scripts/transcribe_local.py /path/to/audio.mp3
 
 在 WorkBuddy、Qclaw、OpenClaw、OpenCode 等 Agent 平台的市场中搜索 `douyin-transcribe-lz`，一键安装后由 Agent 自动调用。
 
+skill市场
 - SkillHub 市场：https://www.skillhub.cn/skills/douyin-transcribe-lz
 - ClawHub 市场：https://clawhub.ai/liuzheng60/douyin-transcribe-lz
+
+
+
+一行命令安装skill
+```bash
+npx skills add LiuZheng60/douyin-transcribe-lz
+```
+
 
 ### 方式二：手动安装
 
@@ -156,8 +165,6 @@ python scripts/transcribe_local.py /path/to/video.mp4
 # 指定输出目录
 python scripts/transcribe_local.py /path/to/audio.mp3 --output ./result
 ```
-
-本地模式不需要 Playwright，核心依赖为 `whisper` + `ffmpeg` + `requests`。脚本直接读取源文件，不复制、不移动原文件。
 
 ### 支持的媒体格式
 
