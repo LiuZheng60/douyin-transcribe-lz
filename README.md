@@ -104,7 +104,7 @@ skill市场
 
 一行命令安装skill
 ```bash
-npx skills add LiuZheng60/douyin-transcribe-lz
+npx skills add LiuZheng60/douyin-transcribe-lz/douyin-transcribe-lz
 ```
 
 
